@@ -5,6 +5,7 @@ Runs at **9:00 AM UTC** · Report published to GitHub Pages.
 
 | Date | Time | Status | Total | Passed | Failed | Skipped | Report | Run |
 |------|------|--------|------:|-------:|-------:|--------:|--------|-----|
+| 2026-12-28 | 19:55 UTC | ❌ FAILED | 53 | -44 | 1 | 96 | [Allure](https://dhavig.github.io/sdet-automation-framework/daily/266) | [#266](https://github.com/dhavig/sdet-automation-framework/actions/runs/52373253174) |
 | 2026-12-27 | 15:59 UTC | ❌ FAILED | 53 | -44 | 1 | 96 | [Allure](https://dhavig.github.io/sdet-automation-framework/daily/265) | [#265](https://github.com/dhavig/sdet-automation-framework/actions/runs/52133893788) |
 | 2026-12-26 | 15:37 UTC | ❌ FAILED | 53 | -44 | 1 | 96 | [Allure](https://dhavig.github.io/sdet-automation-framework/daily/264) | [#264](https://github.com/dhavig/sdet-automation-framework/actions/runs/51969129169) |
 | 2026-12-25 | 16:24 UTC | ❌ FAILED | 53 | -44 | 1 | 96 | [Allure](https://dhavig.github.io/sdet-automation-framework/daily/263) | [#263](https://github.com/dhavig/sdet-automation-framework/actions/runs/51813955426) |
